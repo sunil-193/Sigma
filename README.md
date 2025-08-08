@@ -1,2 +1,2 @@
 # Sigma
-This is a First Repo
+This is a First Repo.
